@@ -101,6 +101,7 @@
 <p align="center"><b>שפות</b><br>
 <a href="https://dev.java"><img src="https://img.shields.io/badge/Java-CFE6FA?style=for-the-badge&logo=openjdk&logoColor=3F6D9F" alt="Java"></a>
 <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-CFE6FA?style=for-the-badge&logo=typescript&logoColor=3F6D9F" alt="TypeScript"></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-CFE6FA?style=for-the-badge&logo=javascript&logoColor=3F6D9F" alt="JavaScript"></a>
 <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-CFE6FA?style=for-the-badge&logo=python&logoColor=3F6D9F" alt="Python"></a>
 <a href="https://isocpp.org"><img src="https://img.shields.io/badge/C++-CFE6FA?style=for-the-badge&logo=cplusplus&logoColor=3F6D9F" alt="C++"></a>
 <a href="https://en.cppreference.com/w/c"><img src="https://img.shields.io/badge/C-CFE6FA?style=for-the-badge&logo=c&logoColor=3F6D9F" alt="C"></a>
@@ -113,20 +114,31 @@
 <a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring_Boot-DAD5FF?style=for-the-badge&logo=springboot&logoColor=5548C8" alt="Spring Boot"></a>
 <a href="https://fastapi.tiangolo.com"><img src="https://img.shields.io/badge/FastAPI-DAD5FF?style=for-the-badge&logo=fastapi&logoColor=5548C8" alt="FastAPI"></a>
 <a href="https://nodejs.org"><img src="https://img.shields.io/badge/Node.js-DAD5FF?style=for-the-badge&logo=nodedotjs&logoColor=5548C8" alt="Node.js"></a>
+<a href="https://expressjs.com"><img src="https://img.shields.io/badge/Express-DAD5FF?style=for-the-badge&logo=express&logoColor=5548C8" alt="Express"></a>
+<a href="https://restfulapi.net"><img src="https://img.shields.io/badge/REST_APIs-DAD5FF?style=for-the-badge&logo=openapiinitiative&logoColor=5548C8" alt="REST APIs"></a>
 <a href="https://flask.palletsprojects.com"><img src="https://img.shields.io/badge/Flask-DAD5FF?style=for-the-badge&logo=flask&logoColor=5548C8" alt="Flask"></a>
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML%2FCSS-DAD5FF?style=for-the-badge&logo=html5&logoColor=5548C8" alt="HTML/CSS"></a>
 </p>
 
 <p align="center"><b>מסדי נתונים וענן</b><br>
 <a href="https://www.postgresql.org"><img src="https://img.shields.io/badge/PostgreSQL-FBD5E0?style=for-the-badge&logo=postgresql&logoColor=A03A5C" alt="PostgreSQL"></a>
 <a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-FBD5E0?style=for-the-badge&logo=supabase&logoColor=A03A5C" alt="Supabase"></a>
+<a href="https://postgis.net"><img src="https://img.shields.io/badge/PostGIS-FBD5E0?style=for-the-badge&logo=postgresql&logoColor=A03A5C" alt="PostGIS"></a>
+<a href="https://firebase.google.com"><img src="https://img.shields.io/badge/Firebase-FBD5E0?style=for-the-badge&logo=firebase&logoColor=A03A5C" alt="Firebase"></a>
 <a href="https://vercel.com"><img src="https://img.shields.io/badge/Vercel-FBD5E0?style=for-the-badge&logo=vercel&logoColor=A03A5C" alt="Vercel"></a>
 <a href="https://railway.com"><img src="https://img.shields.io/badge/Railway-FBD5E0?style=for-the-badge&logo=railway&logoColor=A03A5C" alt="Railway"></a>
+<a href="https://render.com"><img src="https://img.shields.io/badge/Render-FBD5E0?style=for-the-badge&logo=render&logoColor=A03A5C" alt="Render"></a>
 </p>
 
 <p align="center"><b>נתונים ולמידת מכונה</b><br>
 <a href="https://pytorch.org"><img src="https://img.shields.io/badge/PyTorch-BFEBD9?style=for-the-badge&logo=pytorch&logoColor=1F7350" alt="PyTorch"></a>
 <a href="https://scikit-learn.org"><img src="https://img.shields.io/badge/Scikit--Learn-BFEBD9?style=for-the-badge&logo=scikitlearn&logoColor=1F7350" alt="Scikit-Learn"></a>
 <a href="https://onnx.ai"><img src="https://img.shields.io/badge/ONNX-BFEBD9?style=for-the-badge&logo=onnx&logoColor=1F7350" alt="ONNX"></a>
+<a href="https://www.tensorflow.org/js"><img src="https://img.shields.io/badge/TensorFlow.js-BFEBD9?style=for-the-badge&logo=tensorflow&logoColor=1F7350" alt="TensorFlow.js"></a>
+<a href="https://pandas.pydata.org"><img src="https://img.shields.io/badge/Pandas-BFEBD9?style=for-the-badge&logo=pandas&logoColor=1F7350" alt="Pandas"></a>
+<a href="https://numpy.org"><img src="https://img.shields.io/badge/NumPy-BFEBD9?style=for-the-badge&logo=numpy&logoColor=1F7350" alt="NumPy"></a>
+<a href="https://github.com/openai/whisper"><img src="https://img.shields.io/badge/Whisper-BFEBD9?style=for-the-badge&logo=openai&logoColor=1F7350" alt="Whisper"></a>
+<a href="https://ollama.com"><img src="https://img.shields.io/badge/Ollama-BFEBD9?style=for-the-badge&logo=ollama&logoColor=1F7350" alt="Ollama"></a>
 </p>
 
 <p align="center"><b>כלים</b><br>
