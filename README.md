@@ -10,7 +10,7 @@
 
 <p align="center">
   3rd-year Computer Science student at HIT who enjoys building complete, working software, from database to deployment.<br>
-  <b>Looking for a Software Engineering student position.</b>
+  <b>Looking for a Software Engineering or Machine Learning student position.</b>
 </p>
 
 <p align="center">
