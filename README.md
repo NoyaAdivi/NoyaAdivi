@@ -40,7 +40,7 @@
   <code>Next.js 15</code> · <code>React 19</code> · <code>TypeScript</code> · <code>PostgreSQL + PostGIS</code> · <code>Supabase</code> · <code>Mapbox GL</code> · <code>Tesseract OCR</code> · <code>Claude API</code> · <code>GitHub Actions</code>
 </p>
 
-<h2 align="center"><a href="https://divistay.onrender.com">🏨</a> DiviStay</h2>
+<h2 align="center"><a href="https://divistay.onrender.com"><img src="https://raw.githubusercontent.com/NoyaAdivi/DiviStay/main/src/main/resources/static/img/icons/icon-192.png" height="38" align="center" alt=""></a> DiviStay</h2>
 
 <p align="center">
   <b>Group trips, split fairly.</b> Group hotel booking where everyone pays their own share,<br>
