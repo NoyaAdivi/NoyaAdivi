@@ -34,6 +34,7 @@
 <p align="center">
   <a href="https://okeat.vercel.app"><img src="https://img.shields.io/badge/Open_live_site-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="Open live site"></a>
   <a href="https://github.com/NoyaAdivi/Okeat"><img src="https://img.shields.io/badge/View_code-DAD5FF?style=for-the-badge&logo=github&logoColor=5548C8" alt="View code"></a>
+  <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><img src="https://img.shields.io/badge/Featured_on_Mako-FFF1C9?style=for-the-badge&logo=googlenews&logoColor=B98A1E" alt="Featured on Mako"></a>
 </p>
 
 <p align="center">

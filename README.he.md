@@ -36,6 +36,7 @@
 <p align="center">
   <a href="https://okeat.vercel.app"><img src="https://img.shields.io/badge/%D7%9C%D7%90%D7%AA%D7%A8_%D7%94%D7%97%D7%99-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="לאתר החי"></a>
   <a href="https://github.com/NoyaAdivi/Okeat/blob/main/README.he.md"><img src="https://img.shields.io/badge/%D7%9C%D7%A7%D7%95%D7%93-DAD5FF?style=for-the-badge&logo=github&logoColor=5548C8" alt="לקוד"></a>
+  <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><img src="https://img.shields.io/badge/%D7%9B%D7%AA%D7%91%D7%94_%D7%91%D7%9E%D7%90%D7%A7%D7%95-FFF1C9?style=for-the-badge&logo=googlenews&logoColor=B98A1E" alt="כתבה במאקו"></a>
 </p>
 
 <p align="center">
