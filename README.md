@@ -10,7 +10,8 @@
 
 <p align="center">
   3rd-year Computer Science student at HIT who enjoys building complete, working software, from database to deployment.<br>
-  <b>Looking for a Software Engineering or Machine Learning student position.</b>
+  <b>Looking for a Software Engineering or Machine Learning student position.</b><br><br>
+  📺 <a href="https://noyaadivi.github.io/noya-website/#press"><b>Live TV interview on Kan 11</b></a> · 📰 <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><b>mako</b></a> · 📰 <a href="https://www.israelhayom.co.il/food/food-news/article/22078734"><b>Israel Hayom</b></a>, featured for building Okeat on my own
 </p>
 
 <p align="center">
@@ -34,7 +35,12 @@
 <p align="center">
   <a href="https://okeat.vercel.app"><img src="https://img.shields.io/badge/Open_live_site-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="Open live site"></a>
   <a href="https://github.com/NoyaAdivi/Okeat"><img src="https://img.shields.io/badge/View_code-DAD5FF?style=for-the-badge&logo=github&logoColor=5548C8" alt="View code"></a>
-  <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><img src="https://img.shields.io/badge/Featured_on_Mako-FFF1C9?style=for-the-badge&logo=googlenews&logoColor=B98A1E" alt="Featured on Mako"></a>
+</p>
+
+<p align="center">
+  <a href="https://noyaadivi.github.io/noya-website/#press"><img src="https://img.shields.io/badge/%F0%9F%93%BA_Live_on_Kan_11-FFD9DE?style=for-the-badge" alt="Live TV interview on Kan 11"></a>
+  <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><img src="https://img.shields.io/badge/Featured_on_mako-FFF1C9?style=for-the-badge&logo=googlenews&logoColor=B98A1E" alt="Featured on mako"></a>
+  <a href="https://www.israelhayom.co.il/food/food-news/article/22078734"><img src="https://img.shields.io/badge/Israel_Hayom-D9E8FF?style=for-the-badge&logo=googlenews&logoColor=2F5FB3" alt="Featured in Israel Hayom"></a>
 </p>
 
 <p align="center">

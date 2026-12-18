@@ -12,7 +12,8 @@
 
 <p align="center">
   סטודנטית שנה ג' למדעי המחשב ב־HIT, שאוהבת לבנות תוכנה שלמה ועובדת, ממסד הנתונים ועד העלייה לאוויר.<br>
-  <b>מחפשת משרת סטודנטית בהנדסת תוכנה או בלמידת מכונה.</b>
+  <b>מחפשת משרת סטודנטית בהנדסת תוכנה או בלמידת מכונה.</b><br><br>
+  📺 <a href="https://noyaadivi.github.io/noya-website/#press"><b>ראיון חי בכאן 11</b></a> · 📰 <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><b>כתבה במאקו</b></a> · 📰 <a href="https://www.israelhayom.co.il/food/food-news/article/22078734"><b>כתבה בישראל היום</b></a>, על Okeat שבניתי לבד
 </p>
 
 <p align="center">
@@ -36,7 +37,12 @@
 <p align="center">
   <a href="https://okeat.vercel.app"><img src="https://img.shields.io/badge/%D7%9C%D7%90%D7%AA%D7%A8_%D7%94%D7%97%D7%99-FFD5C9?style=for-the-badge&logo=googlechrome&logoColor=A8483A" alt="לאתר החי"></a>
   <a href="https://github.com/NoyaAdivi/Okeat/blob/main/README.he.md"><img src="https://img.shields.io/badge/%D7%9C%D7%A7%D7%95%D7%93-DAD5FF?style=for-the-badge&logo=github&logoColor=5548C8" alt="לקוד"></a>
+</p>
+
+<p align="center">
+  <a href="https://noyaadivi.github.io/noya-website/#press"><img src="https://img.shields.io/badge/%F0%9F%93%BA_%D7%A8%D7%90%D7%99%D7%95%D7%9F_%D7%91%D7%9B%D7%90%D7%9F_11-FFD9DE?style=for-the-badge" alt="ראיון בכאן 11"></a>
   <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><img src="https://img.shields.io/badge/%D7%9B%D7%AA%D7%91%D7%94_%D7%91%D7%9E%D7%90%D7%A7%D7%95-FFF1C9?style=for-the-badge&logo=googlenews&logoColor=B98A1E" alt="כתבה במאקו"></a>
+  <a href="https://www.israelhayom.co.il/food/food-news/article/22078734"><img src="https://img.shields.io/badge/%D7%9B%D7%AA%D7%91%D7%94_%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%D7%94%D7%99%D7%95%D7%9D-D9E8FF?style=for-the-badge&logo=googlenews&logoColor=2F5FB3" alt="כתבה בישראל היום"></a>
 </p>
 
 <p align="center">
