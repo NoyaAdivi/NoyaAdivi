@@ -13,7 +13,7 @@
 <p align="center">
   סטודנטית שנה ג' למדעי המחשב ב־HIT, שאוהבת לבנות תוכנה שלמה ועובדת, ממסד הנתונים ועד העלייה לאוויר.<br>
   <b>מחפשת משרת סטודנטית בהנדסת תוכנה או בלמידת מכונה.</b><br><br>
-  📺 <a href="https://noyaadivi.github.io/noya-website/#press"><b>ראיון חי בכאן 11</b></a> · 📰 <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><b>כתבה במאקו</b></a> · 📰 <a href="https://www.israelhayom.co.il/food/food-news/article/22078734"><b>כתבה בישראל היום</b></a>, על Okeat שבניתי לבד
+  📺 <a href="https://noyaadivi.github.io/noya-website/#press"><b>ראיון חי בכאן 11</b></a> · 📰 <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><b>כתבה במאקו</b></a> · 📰 <a href="https://www.israelhayom.co.il/food/food-news/article/22078734"><b>כתבה בישראל היום</b></a>, על Okeat שבניתי לבד.
 </p>
 
 <p align="center">

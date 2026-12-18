@@ -11,7 +11,7 @@
 <p align="center">
   3rd-year Computer Science student at HIT who enjoys building complete, working software, from database to deployment.<br>
   <b>Looking for a Software Engineering or Machine Learning student position.</b><br><br>
-  📺 <a href="https://noyaadivi.github.io/noya-website/#press"><b>Live TV interview on Kan 11</b></a> · 📰 <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><b>mako</b></a> · 📰 <a href="https://www.israelhayom.co.il/food/food-news/article/22078734"><b>Israel Hayom</b></a>, featured for building Okeat on my own
+  📺 <a href="https://noyaadivi.github.io/noya-website/#press"><b>Live TV interview on Kan 11</b></a> · 📰 <a href="https://www.mako.co.il/nexter-news/Article-8ef77a1ce2712a1027.htm"><b>mako</b></a> · 📰 <a href="https://www.israelhayom.co.il/food/food-news/article/22078734"><b>Israel Hayom</b></a>, featured for building Okeat on my own.
 </p>
 
 <p align="center">
